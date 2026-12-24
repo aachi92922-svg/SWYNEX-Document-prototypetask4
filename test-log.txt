@@ -1,0 +1,3 @@
+T01 Pass | expected: 11 NORMAL 13 ALERT 0 ERROR; all sensors wired: yes | observed: 11 NORMAL 13 ALERT 0 ERROR; all sensors wired: yes
+T02 Pass | expected: ERROR: missing value | observed: ERROR: missing value
+T03 Pass | expected: ERROR: out of range 0-100 | observed: ERROR: out of range 0-100

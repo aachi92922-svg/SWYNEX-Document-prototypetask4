@@ -1,0 +1,6 @@
+signal,virtual_part,arduino_pin,direction,signal_range
+voltage,Voltage sensor module (simulated),A0,input,0-5 V = 0-100 V
+current,Current sensor module (simulated),A1,input,0-5 V = 0-100 A
+temperature,Temperature sensor module (simulated),A2,input,0-5 V = 0-100 degC
+alert,Red LED + 220 ohm resistor to GND,D8,output,HIGH when ALERT
+error,Yellow LED + 220 ohm resistor to GND,D9,output,HIGH when ERROR

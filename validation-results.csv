@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,11 NORMAL 13 ALERT 0 ERROR; all sensors wired: yes,11 NORMAL 13 ALERT 0 ERROR; all sensors wired: yes,Pass,practice-data.csv; test-log.txt
+T02,Missing or empty input,ERROR: missing value,ERROR: missing value,Pass,test-missing.csv; test-log.txt
+T03,Constraint violation,ERROR: out of range 0-100,ERROR: out of range 0-100,Pass,test-invalid.csv; test-log.txt
